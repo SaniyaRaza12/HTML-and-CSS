@@ -1,0 +1,50 @@
+
+p{
+  font-family: Arial;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.profile-picture{
+  width: 600px;
+  margin-right: 20px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+  display:inline-block;
+}
+.profile-picture{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+.name{
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 8px;
+  margin-bottom: 4px;
+}
+.mutual-friends{
+  font-size: 16px;
+  color: rgb(100,100,100);
+  margin-left: 8px;
+  margin-bottom: 12px;
+}
+.add-friend-button{
+  background-color: rgb(0,120,255);
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+.add-friend-button:hover{
+  background-color: rgb(0,100,200);
+  padding:20px 40px;
+  transition: padding 0.5s;
+}
