@@ -4,6 +4,11 @@ p{
   margin-top: 0px;
   margin-bottom: 0px;
 }
+.grid{
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  column-gap: 20px;
+}
 
 .profile-picture{
   width: 600px;

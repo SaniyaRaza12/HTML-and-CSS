@@ -1,0 +1,15 @@
+
+.flexbox{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-width: 1px ;
+  border-color: rgb(150,150,150);
+  border-style: solid;
+  height: 50px;
+  align-items: center;
+
+}
+.lightpink{
+  background-color: lightpink;
+}

@@ -1,0 +1,54 @@
+
+div {
+  font-family: Arial;
+}
+body {
+  height: 3000px;
+}
+.section-1{
+  background-color: rgb(33,33,33);
+  position: fixed;
+  left:0;
+  top:0;
+  bottom: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+
+}
+.picture{
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  border-radius: 25px;
+  margin-bottom: 10px;
+}
+.section-2{
+  background-color: rgb(55,55,55);
+  position: fixed;
+  left:70px;
+  top:0px;
+  bottom: 0px;
+  padding-top: 15px;
+  padding-left:15px;
+  padding-right: 15px;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  
+}
+.new{
+  color: white;
+  font-size: 14px;
+}
+.create-new{
+  color: rgb(150,150,150);
+  font-size: 25px;
+}
+.channel{
+  color:rgb(150,150,150);
+  margin-bottom: 16px;
+}

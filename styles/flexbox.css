@@ -1,0 +1,47 @@
+
+.flexbox{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.flexbox2{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+}
+.lightpink{
+  background-color: lightpink;
+   
+}
+.lightblue{
+  background-color: lightblue;
+}
+.item1{
+  width: 200px;
+}
+.item2{
+  width: 75px;
+}
+.item1{
+  background-color: lightblue;
+  width: 50px;
+}
+.item2{
+  background-color: lightpink;
+  flex: 1;
+}
+.item3{
+  background-color: lightblue;
+  width: 50px;
+}
+.page{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+.lightpinkbox{
+  background-color: lightpink;
+}
